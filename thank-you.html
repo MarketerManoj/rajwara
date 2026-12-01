@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thank You | Rajwara Royale Jaipur</title>
+
+    <!-- Google Tag Manager (Replace GTM-XXXXXXX with your GTM Container ID) -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-XXXXXXX");
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <main
+      class="section section-maroon"
+      style="min-height: 100vh; display: grid; place-items: center; padding: 2rem 1rem"
+    >
+      <div
+        class="lead-card"
+        style="max-width: 600px; width: 100%; text-align: center; padding: 3rem 2rem"
+      >
+        <div
+          class="brand-crest"
+          style="width: 64px; height: 64px; margin: 0 auto 1.2rem; font-size: 1.8rem"
+        >
+          ✓
+        </div>
+        <span
+          class="eyebrow"
+          style="
+            background: rgba(92, 10, 30, 0.08);
+            color: var(--maroon);
+            border-color: rgba(92, 10, 30, 0.2);
+          "
+        >
+          Royal Inquiry Confirmed
+        </span>
+        <h1 style="color: var(--maroon); font-size: 2.6rem; margin-bottom: 0.6rem">
+          Khamma Ghani, <span id="ty-name">Royal Guest</span>!
+        </h1>
+        <p style="color: var(--muted); margin-bottom: 1.5rem">
+          Your Jaipur travel request for
+          <strong id="ty-package" style="color: var(--maroon)"
+            >Bespoke Royal Itinerary</strong
+          >
+          has been received. Our Jaipur Heritage Specialist will contact you on
+          <strong id="ty-phone">your number</strong> within 15 minutes.
+        </p>
+
+        <div
+          style="
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.9rem;
+            justify-content: center;
+            margin-top: 1.5rem;
+          "
+        >
+          <a
+            href="https://wa.me/919555442836?text=Namaste!%20I%20just%20submitted%20my%20Jaipur%20travel%20inquiry%20on%20your%20website."
+            target="_blank"
+            rel="noopener"
+            class="btn btn-gold"
+            data-gtm-event="whatsapp_click"
+          >
+            Fast-Track on WhatsApp
+          </a>
+          <a href="tel:+919555442836" class="btn btn-royal" data-gtm-event="call_click">
+            Call +91 95554 42836
+          </a>
+          <a href="index.html" class="btn btn-sm" style="border: 1px solid #d7cbb8">
+            ← Back to Home
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: "thank_you_page_view" });
+
+      try {
+        const saved = JSON.parse(sessionStorage.getItem("rajwara_last_lead") || "{}");
+        if (saved.fullName) {
+          document.getElementById("ty-name").textContent = saved.fullName;
+        }
+        if (saved.packageName) {
+          document.getElementById("ty-package").textContent = saved.packageName;
+        }
+        if (saved.phone) {
+          document.getElementById("ty-phone").textContent = saved.phone;
+        }
+      } catch (e) {}
+    </script>
+  </body>
+</html>
